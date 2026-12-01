@@ -93,7 +93,7 @@ export function exportTransactionsCSV(dataset: FinanceDataset): void {
   const url = URL.createObjectURL(blob);
   const link = document.createElement('a');
   link.href = url;
-  link.download = `kauri-finances-export-${new Date().toISOString().slice(0, 10)}.csv`;
+  link.download = `finances-export-${new Date().toISOString().slice(0, 10)}.csv`;
   document.body.appendChild(link);
   link.click();
   document.body.removeChild(link);
@@ -132,7 +132,7 @@ export function generateFinancialReportPDF(
   doc.rect(0, 0, 210, 32, 'F');
   doc.setTextColor(255, 255, 255);
   doc.setFontSize(18);
-  doc.text('Kauri Finances — Bilan Financier', 14, 15);
+  doc.text('Finances — Bilan Financier', 14, 15);
   doc.setFontSize(10);
   doc.text(
     `${mode === 'monthly' ? 'Rapport mensuel' : 'Bilan annuel'} : ${range.label} | Généré le ${formatDateFR(
@@ -228,5 +228,5 @@ export function generateFinancialReportPDF(
     });
   }
 
-  doc.save(`kauri-bilan-${mode}-${referenceYear}${mode === 'monthly' ? `-${referenceMonth ?? ''}` : ''}.pdf`);
+  doc.save(`finances-bilan-${mode}-${referenceYear}${mode === 'monthly' ? `-${referenceMonth ?? ''}` : ''}.pdf`);
 }

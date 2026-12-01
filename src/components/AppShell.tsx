@@ -98,7 +98,7 @@ export const AppShell: React.FC = () => {
       <aside className="hidden lg:flex lg:flex-col lg:w-64 lg:shrink-0 border-r border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 sticky top-0 h-screen">
         <div className="h-16 px-5 flex items-center border-b border-slate-200 dark:border-slate-800">
           <span className="text-lg font-bold tracking-tight text-slate-900 dark:text-white whitespace-nowrap">
-            Kauri Finances
+            Finances
           </span>
         </div>
 
@@ -139,7 +139,7 @@ export const AppShell: React.FC = () => {
           />
           <aside className="relative w-72 max-w-[85vw] bg-white dark:bg-slate-900 h-full flex flex-col border-r border-slate-200 dark:border-slate-800 z-10">
             <div className="h-14 px-4 flex items-center justify-between border-b border-slate-200 dark:border-slate-800">
-              <span className="text-base font-bold text-slate-900 dark:text-white">Kauri Finances</span>
+              <span className="text-base font-bold text-slate-900 dark:text-white">Finances</span>
               <button
                 type="button"
                 onClick={() => setMobileMenuOpen(false)}

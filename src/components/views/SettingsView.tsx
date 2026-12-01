@@ -250,7 +250,7 @@ export const SettingsView: React.FC = () => {
             </h2>
           </div>
           <p className="text-xs text-slate-500 dark:text-slate-400">
-            Zéro base distante, zéro télémétrie externe. Vous pouvez installer Kauri Finances sur votre ordinateur ou smartphone.
+            Zéro base distante, zéro télémétrie externe. Vous pouvez installer Finances sur votre ordinateur ou smartphone.
           </p>
         </div>
         <PWAInstallButton />

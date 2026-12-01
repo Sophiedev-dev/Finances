@@ -15,8 +15,8 @@ export default defineConfig(() => {
         includeAssets: ['icon.svg', 'apple-touch-icon.png', 'pwa-192x192.png', 'pwa-512x512.png', 'pwa-maskable-512x512.png'],
         manifest: {
           id: '/',
-          name: 'Kauri Finances',
-          short_name: 'Kauri',
+          name: 'Finances',
+          short_name: 'Finances',
           description: 'Gestion financière personnelle, suivi des dépenses, budgets et épargne à long terme en XAF.',
           theme_color: '#0F172A',
           background_color: '#F8FAFC',

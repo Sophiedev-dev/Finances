@@ -105,10 +105,11 @@ export function validateBackupPayload(raw: unknown): {
   }
 
   const obj = raw as Record<string, unknown>;
-  if (obj.app !== 'Kauri Finances' || typeof obj.version !== 'number' || !obj.data || typeof obj.data !== 'object') {
+  const validAppNames = ['Finances', 'Kauri Finances'];
+  if (!validAppNames.includes(String(obj.app)) || typeof obj.version !== 'number' || !obj.data || typeof obj.data !== 'object') {
     return {
       valid: false,
-      error: 'Format de sauvegarde non reconnu. Utilisez un fichier exporté depuis Kauri Finances.',
+      error: 'Format de sauvegarde non reconnu. Utilisez un fichier exporté depuis Finances.',
     };
   }
 
@@ -325,7 +326,7 @@ class IndexedDbFinanceStorage implements FinanceStorageService {
     await this.saveSettings(updatedSettings);
     return {
       version: 1,
-      app: 'Kauri Finances',
+      app: 'Finances',
       exportedAt: now,
       data: {
         ...data,

@@ -496,7 +496,7 @@ export const FinanceProvider: React.FC<{ children: React.ReactNode }> = ({ child
     const url = URL.createObjectURL(blob);
     const link = document.createElement('a');
     link.href = url;
-    link.download = `kauri-finances-sauvegarde-${new Date().toISOString().slice(0, 10)}.json`;
+    link.download = `finances-sauvegarde-${new Date().toISOString().slice(0, 10)}.json`;
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
