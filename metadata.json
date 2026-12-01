@@ -1,0 +1,6 @@
+{
+  "name": "Kauri Finances",
+  "description": "Application web personnelle de gestion financière, suivi des dépenses, budgets et épargne à long terme en XAF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

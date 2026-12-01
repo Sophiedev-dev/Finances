@@ -1,0 +1,118 @@
+import { AppSettings, Category } from '../../types/finance';
+
+export const DEFAULT_SETTINGS: AppSettings = {
+  id: 'singleton',
+  monthlySalaryReference: 0,
+  monthlySavingsTarget: 0,
+  hideSensitiveAmounts: false,
+  theme: 'light',
+};
+
+export const DEFAULT_CATEGORIES: Category[] = [
+  // Transport (explicitly separated as required by spec)
+  {
+    id: 'cat-transport-aller',
+    name: 'Transport aller (domicile → destination)',
+    group: 'transport',
+    color: '#0EA5E9',
+    isDefault: true,
+    createdAt: '2026-01-01T00:00:00.000Z',
+  },
+  {
+    id: 'cat-transport-retour',
+    name: 'Transport retour (destination → domicile)',
+    group: 'transport',
+    color: '#0284C7',
+    isDefault: true,
+    createdAt: '2026-01-01T00:00:00.000Z',
+  },
+  {
+    id: 'cat-transport-sorties',
+    name: 'Transport pour sorties et déplacements personnels',
+    group: 'transport',
+    color: '#38BDF8',
+    isDefault: true,
+    createdAt: '2026-01-01T00:00:00.000Z',
+  },
+  {
+    id: 'cat-transport-autres',
+    name: 'Autres déplacements',
+    group: 'transport',
+    color: '#7DD3FC',
+    isDefault: true,
+    createdAt: '2026-01-01T00:00:00.000Z',
+  },
+  // Other life categories
+  {
+    id: 'cat-nourriture',
+    name: 'Nourriture et repas',
+    group: 'life',
+    color: '#10B981',
+    isDefault: true,
+    createdAt: '2026-01-01T00:00:00.000Z',
+  },
+  {
+    id: 'cat-courses',
+    name: 'Courses et achats personnels',
+    group: 'life',
+    color: '#F59E0B',
+    isDefault: true,
+    createdAt: '2026-01-01T00:00:00.000Z',
+  },
+  {
+    id: 'cat-telecom',
+    name: 'Téléphone et Internet',
+    group: 'life',
+    color: '#6366F1',
+    isDefault: true,
+    createdAt: '2026-01-01T00:00:00.000Z',
+  },
+  {
+    id: 'cat-sante',
+    name: 'Santé',
+    group: 'life',
+    color: '#EF4444',
+    isDefault: true,
+    createdAt: '2026-01-01T00:00:00.000Z',
+  },
+  {
+    id: 'cat-logement',
+    name: 'Logement',
+    group: 'life',
+    color: '#8B5CF6',
+    isDefault: true,
+    createdAt: '2026-01-01T00:00:00.000Z',
+  },
+  {
+    id: 'cat-loisirs',
+    name: 'Loisirs et divertissements',
+    group: 'life',
+    color: '#EC4899',
+    isDefault: true,
+    createdAt: '2026-01-01T00:00:00.000Z',
+  },
+  {
+    id: 'cat-etudes',
+    name: 'Études et formations',
+    group: 'life',
+    color: '#14B8A6',
+    isDefault: true,
+    createdAt: '2026-01-01T00:00:00.000Z',
+  },
+  {
+    id: 'cat-famille',
+    name: 'Famille et aides',
+    group: 'life',
+    color: '#F97316',
+    isDefault: true,
+    createdAt: '2026-01-01T00:00:00.000Z',
+  },
+  {
+    id: 'cat-autres',
+    name: 'Autres dépenses',
+    group: 'life',
+    color: '#64748B',
+    isDefault: true,
+    createdAt: '2026-01-01T00:00:00.000Z',
+  },
+];
